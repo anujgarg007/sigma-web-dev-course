@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selectors</title>
+    <!-- <link rel="stylesheet" href="style.css">  -->
+    <style>
+        /* element selector */
+        /* div {
+            background-color: red;
+        } */
+         /* universal selector */
+         *{
+            margin: 0;
+            padding: 0;
+         }
+         .red {
+            background-color: red;  
+         }
+         /* id selector */
+         #blue {
+            background-color: blue;
+         }
+         /* div > p {
+            color: rgb(20, 23, 210);
+            background-color: rgb(4, 136, 79);
+         } */
+          /* descendent selector */
+          div p {
+            color: rgb(20, 23, 210);
+            background-color: rgb(4, 136, 79);  
+         }
+         /* pseudo selector */
+        a:visited {
+            color: red;
+        }
+        a:link {
+            color: green;
+        }
+       a:active{
+        background-color: blue;
+       }
+       a:hover{
+        background-color: yellow;
+       }
+    </style>
+</head>
+
+<body>
+    <div class="red">
+        I am a div
+    </div>
+    <div id="blue">
+        I am another div
+    </div>
+    <div>
+        hello my name is anuj garg
+        <p>I am a paragraph</p>
+    </div>
+    <div>
+        hello my name is anuj garg
+        <article>
+            <p>I am an article</p>
+        </article>
+        <p>I am a paragraph</p>
+    </div>
+    <div>
+        <a href="https://www.youtube.com">go to youtube</a>
+        <a href="https://www.google.com">go to google</a>
+    </div>
+</body>
+
+</html>

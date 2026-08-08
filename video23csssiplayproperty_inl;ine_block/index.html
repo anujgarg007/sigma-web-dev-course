@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .box {
+            display: inline;
+            /* diplay: inline-block; */
+            /* padding inline not apply from top so use inline-block */
+            margin: 10px;
+        display: inline-block;
+            /* width: 100px;
+            height: 100px;
+            background-color: lightblue; */
+            /* display: inline-block; */
+            /* width: 100px; */
+            border: 1px solid #5311bd;
+            padding: 10px;
+            /* margin: 10px; */
+        }
+        .box1 {
+            background-color: lightblue;
+            /* display: none; */
+            visibility: hidden;
+        }
+        .box2 {
+            background-color: lightgreen;
+        }
+        .box3 {
+            display:flex;
+            justify-content: center;
+            background-color: lightcoral;
+        }   
+    </style>
+</head>
+
+<body>
+    <div class="box box1">i am a box</div>
+    <div class="box box2">i am another box</div>
+    <div class="box box3">i am
+        also an nice box
+    </div>
+    <!-- <span>i am a span
+    </span>
+    <span>i am another span</span> -->
+</body>
+
+</html>
